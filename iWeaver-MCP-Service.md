@@ -78,6 +78,7 @@ Free tier available for developers. Pay-as-you-go and enterprise licensing optio
 
 2. **Get Your API Key**  
    Generate secure access tokens to begin testing in your development environment.
+![iWeaver MCP server Key](https://github.com/iWeaver-Space/product/blob/main/iweaver-mcp-server.png)
 
 3. **Try Agent APIs**  
    Use the interactive playground or SDKs to test agent capabilities and explore sample use cases.
