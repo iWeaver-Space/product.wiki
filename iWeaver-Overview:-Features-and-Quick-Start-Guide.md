@@ -42,7 +42,7 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 - Instantly transforms documents, links, or transcripts into editable mind maps.
 - Helps you visualize complex ideas, structure projects, and enhance deep learning.
 4. **AI Analysis Agents**\
-   ` `Delivers tailored insights across a variety of domains, including:
+   Delivers tailored insights across a variety of domains, including:
 - Market trends and competitor analysis
 - Business model evaluation
 - Survey and feedback interpretation
@@ -54,14 +54,16 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 
 <a name="heading_5"></a>**Step 1: Sign Up & Log In**
 
-- Open your browser and go to: [**https://www.iweaver.ai**](https://www.iweaver.ai/) Or search **“iWeaver AI”** on Google and click the official site.
+- Open your browser and go to: [**iweaver.ai**](https://www.iweaver.ai/) Or search **“iWeaver AI”** on Google and click the official site.
 - On the homepage, click the **“Log In”** button in the top-right corner.
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.001.png)
+![iWeaver logo](https://github.com/iWeaver-Space/product/blob/main/homepage.png)
+
 
 - In the pop-up window, select “Sign in with Google”
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.002.png)
+![iWeaver login](https://github.com/iWeaver-Space/product/blob/main/login.png)
+
 
 - Choose the Google account you'd like to use (or enter your email and password manually).
 - Once you're signed in, you'll be taken to the iWeaver dashboard where you can begin using the features.
@@ -71,13 +73,16 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 - Use the 📎 attachment icon to upload up to 20 files at a time
 - Supported formats include PDF, DOCX, MP4, MP3, JPG, PNG, etc.
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.003.png)
+![iWeaver upload](https://github.com/iWeaver-Space/product/blob/main/upload.png)
+
 
 <a name="heading_7"></a>**Step 3: Choose an Agent**
 
 - Just mention an Agent in the chat, or choose one from the top Agents listed in the left sidebar.
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.004.png)
+
+![iWeaver agents](https://github.com/iWeaver-Space/product/blob/main/iweaver-agents.png)
+
 
 <a name="heading_8"></a>**Step 4: Review and Interact**
 
@@ -93,7 +98,9 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 - All uploaded files are automatically saved to your **personal knowledge base**. Only you can access these files, ensuring privacy and data security.
 - Click the “Knowledge” button in the upper-right corner to view your saved files. Use Topics to organize your files into separate collections.
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.005.png)
+
+![iWeaver knowledgebase](https://github.com/iWeaver-Space/product/blob/main/iweaver-knowledgebase.png)
+
 
 1. **What are Topics and how do they work?**\
    ` `Topics are customizable folders designed to group documents around specific projects or workflows. To create one:
@@ -102,7 +109,8 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 1) You can rename the topic or add notes at any time.\
    ` `This helps you stay organized and focused on your goals.
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.006.png)
+![iWeaver sidebar](https://github.com/iWeaver-Space/product/blob/main/sidebar.png)
+
 
 <a name="heading_11"></a>6. **iWeaver Ecosystem**
 
@@ -113,7 +121,16 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 
 <a name="heading_12"></a>7. **iWeaver vs ChatGPT** 
 
-![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.007.jpeg)
+| Feature         | iWeaver                                      | ChatGPT                    |
+|----------------|-----------------------------------------------|----------------------------|
+| Core Focus      | Personal Knowledge Base + Specialized Agents | General-Purpose AI Chat    |
+| Content Types   | Docs, Videos, Audio, Web, Images              | Text Input                 |
+| Mind Map        | ✅ Yes                                        | ❌ No                      |
+| File Management | ✅ Built-in                                   | ❌ No                      |
+| Summarization   | ✅ Multi-Format                               | ✅ Limited                 |
+| Custom Agents   | ✅ 100+ Specialized                           | ❌                         |
+
+
 
 **Summary:**
 
